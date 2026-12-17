@@ -1,0 +1,9 @@
+1. Print numbers from 1 to 100 using a loop.
+
+2. Print the multiplication table of a number entered by the user.
+
+3. Calculate the sum of all even numbers from 1 to N.
+
+4. Reverse a given number using a loop.
+
+5. Check whether a given number is prime or not.
