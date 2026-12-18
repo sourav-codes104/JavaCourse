@@ -1,0 +1,14 @@
+JAVA METHODS – PRACTICE SHEET (10 QUESTIONS)
+
+1. Write a method named isEven() that accepts an integer and returns true if the number is even, otherwise false.
+2. Write a method named findMaximum() that accepts three integers and returns the largest among them.
+3. Write a method named factorial() that accepts an integer and returns its factorial. Do not use recursion.
+4. Write a method named isPrime() that accepts an integer and returns whether the number is prime or not.
+5. Write a method named reverseNumber() that accepts an integer and returns its reversed number.
+6. Write a method named calculatePower() that accepts two integers (base and exponent) and returns base raised to the power of exponent without using Math.pow().
+7. Write an overloaded method named calculateArea() that calculates:
+   - Area of a square (one parameter).
+   - Area of a rectangle (two parameters).
+   - Area of a circle (one double parameter).
+8. Write a method named sumOfDigits() that accepts an integer and returns the sum of its digits.
+
