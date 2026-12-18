@@ -1,0 +1,27 @@
+# Java – 1D Array Practice Sheet
+
+Q1. Array Input & Output: Create an array of N integers, take input from the user, and print all elements.
+
+Q2. Sum and Average: Find the sum and average of all elements in an array.
+
+Q3. Maximum and Minimum: Find the largest and smallest elements without using built-in sorting methods.
+
+Q4. Linear Search: Search for a given number in an array and print its index if found.
+
+Q5. Reverse an Array: Reverse an array without creating another array.
+
+Q6. Second Largest: Find the second-largest distinct element without sorting the array.
+
+Q7. Count Even and Odd: Count the number of even and odd elements in an array.
+
+Q8. Move Zeros to End: Move all zeros to the end while maintaining the relative order of non-zero elements.
+
+Example: `[0, 1, 0, 3, 12]` → `[1, 3, 12, 0, 0]`
+
+Q9. Remove Duplicates: Remove duplicate elements and print only unique elements.
+
+Example: `[1, 2, 2, 3, 4, 4, 5]` → `[1, 2, 3, 4, 5]`
+
+Q10. Rotate Array: Rotate an array to the right by K positions.
+
+Example: `[1, 2, 3, 4, 5]`, K = 2 → `[4, 5, 1, 2, 3]`
